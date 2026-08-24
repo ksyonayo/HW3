@@ -3,6 +3,7 @@ package tests;
 import com.codeborne.selenide.Configuration;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeAll;
+import static com.codeborne.selenide.Condition.text;
 
 import static com.codeborne.selenide.Selenide.closeWebDriver;
 
@@ -11,14 +12,11 @@ public class TestBase {
         static void BeforeAll() {
         Configuration.browser = "chrome";
         Configuration.browserSize = "1920x1080";
-        //Configuration.browserVersion = "144.0";
+        //Configuration.browserVersion = "150.0";
         Configuration.baseUrl = "https://demoqa.com";
         Configuration.pageLoadStrategy = "eager";
-        Configuration.timeout = 10000; // default 4000
+        Configuration.timeout = 10000; // default 4000;
+            Configuration.holdBrowserOpen = true;
     }
 
-   @AfterEach
-     void afterEach() {
-          closeWebDriver();
-    }
 }
