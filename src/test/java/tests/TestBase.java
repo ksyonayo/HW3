@@ -9,7 +9,7 @@ import static com.codeborne.selenide.Selenide.closeWebDriver;
 
 public class TestBase {
         @BeforeAll
-        static void beforeAll() {
+        static void configureEnv() {
         Configuration.browser = "chrome";
         Configuration.browserSize = "1920x1080";
         Configuration.browserVersion = "150.0";
