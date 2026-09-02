@@ -20,29 +20,29 @@ public class PracticeFormTests extends TestBase {
         open("/automation-practice-form");
 
         // Заполнение формы
-        $("[id= firstName]").setValue("Kseniia");
-        $("[id= lastName]").setValue("Alekseeva");
-        $("[id= userEmail]").setValue("123@123.ru");
-        $("[id= gender-radio-2]").click();
-        $("[id= userNumber]").setValue("9264467746");
-        $("[id= dateOfBirthInput]").click();
-        $("[class= react-datepicker__month-select]").selectOption("September");
-        $("[class= react-datepicker__year-select]").selectOption("1993");
+        $("#firstName").setValue("Kseniia");
+        $("#lastName").setValue("Alekseeva");
+        $("#userEmail").setValue("123@123.ru");
+        $("#gender-radio-2").click();
+        $("#userNumber").setValue("9264467746");
+        $("#dateOfBirthInput").click();
+        $(".react-datepicker__month-select").selectOption("September");
+        $(".react-datepicker__year-select").selectOption("1993");
         $(".react-datepicker__day--012:not(.react-datepicker__day--outside-month)").shouldBe(visible).click();
-        $("[id= subjectsInput]").setValue("Comp").pressEnter();
-        $("[id= hobbies-checkbox-1]").click();
-        $("[id= uploadPicture]").uploadFromClasspath("image3HW.png");
-        $("[id= currentAddress]").setValue("ул. Рогова, д 1");
-        $("[id= state]").click();
+        $("#subjectsInput").setValue("Comp").pressEnter();
+        $("#hobbies-checkbox-1").click();
+        $("#uploadPicture").uploadFromClasspath("image3HW.png");
+        $("#currentAddress").setValue("ул. Рогова, д 1");
+        $("#state").click();
         $("#react-select-3-option-0").click();
-        $("[id= city]").click();
+        $("#city").click();
         $("#react-select-4-option-1").click();
-        $("[id= submit]").click();
+        $("#submit").click();
 
         // Проверки
         $(".modal-content").shouldBe(visible);
         $(".modal-header").shouldHave(text("Thanks for submitting the form"));
-        $("[id= closeLargeModal]").shouldBe(visible);
+        $("#closeLargeModal").shouldBe(visible);
 
         $(".table-responsive").$(byText("Student Name")).parent().shouldHave(text("Kseniia Alekseeva"));
         $(".table-responsive").$(byText("Student Email")).parent().shouldHave(text("123@123.ru"));
@@ -61,36 +61,35 @@ public class PracticeFormTests extends TestBase {
         open("/automation-practice-form");
 
         // Заполнение формы
-        $("[id= firstName]").setValue("Kseniia");
-        $("[id= lastName]").setValue("Alekseeva");
-        $("[id= userEmail]").setValue("123@123.ru");
-        $("[id= gender-radio-2]").click();
-        $("[id= userNumber]").setValue("9264467746");
-        $("[id= dateOfBirthInput]").click();
-        $("[class= react-datepicker__month-select]").selectOption("September");
-        $("[class= react-datepicker__year-select]").selectOption("1993");
+        $("#firstName").setValue("Kseniia");
+        $("#lastName").setValue("Alekseeva");
+        $("#userEmail").setValue("123@123.ru");
+        $("#gender-radio-2").click();
+        $("#userNumber").setValue("9264467746");
+        $("#dateOfBirthInput").click();
+        $(".react-datepicker__month-select").selectOption("September");
+        $(".react-datepicker__year-select").selectOption("1993");
         $(".react-datepicker__day--012:not(.react-datepicker__day--outside-month)").shouldBe(visible).click();
-        $("[id= subjectsInput]").setValue("Comp").pressEnter();
-        $("[id= hobbies-checkbox-1]").click();
-        $("[id= uploadPicture]").uploadFromClasspath("image3HW.png");
-        $("[id= currentAddress]").setValue("ул. Рогова, д 1");
-        $("[id= state]").click();
+        $("#subjectsInput").setValue("Comp").pressEnter();
+        $("#hobbies-checkbox-1").click();
+        $("#uploadPicture").uploadFromClasspath("image3HW.png");
+        $("#currentAddress").setValue("ул. Рогова, д 1");
+        $("#state").click();
         $("#react-select-3-option-0").click();
-        $("[id= city]").click();
+        $("#city").click();
         $("#react-select-4-option-1").click();
-        $("[id= submit]").click();
+        $("#submit").click();
 
             // Проверки
-            $("[id= closeLargeModal]").click();
+            $("#closeLargeModal").click();
             $(".modal-content").shouldNotBe(visible);
-            $("[id= uploadPicture]").uploadFromClasspath("my_abstract_scr.jpg");
         }
 
         @Test
         void SubmitEmptyForm() {
             open("/automation-practice-form");
 
-            $("[id= submit]").click();
+            $("#submit").click();
 
             // Проверки
             $(".modal-content").shouldNotBe(visible);
@@ -101,25 +100,25 @@ public class PracticeFormTests extends TestBase {
             open("/automation-practice-form");
 
             // Заполнение формы
-            $("[id= firstName]").setValue("Kseniia");
-            $("[id= userEmail]").setValue("123@123.ru");
-            $("[id= gender-radio-2]").click();
-            $("[id= userNumber]").setValue("9264467746");
-            $("[id= dateOfBirthInput]").click();
-            $("[class= react-datepicker__month-select]").selectOption("September");
-            $("[class= react-datepicker__year-select]").selectOption("1993");
+            $("#firstName").setValue("Kseniia");
+            $("#userEmail").setValue("123@123.ru");
+            $("#gender-radio-2").click();
+            $("#userNumber").setValue("9264467746");
+            $("#dateOfBirthInput").click();
+            $(".react-datepicker__month-select").selectOption("September");
+            $(".react-datepicker__year-select").selectOption("1993");
             $(".react-datepicker__day--012:not(.react-datepicker__day--outside-month)").shouldBe(visible).click();
-            $("[id= subjectsInput]").setValue("Comp").pressEnter();
-            $("[id= hobbies-checkbox-1]").click();
-            $("[id= uploadPicture]").uploadFromClasspath("image3HW.png");
-            $("[id= currentAddress]").setValue("ул. Рогова, д 1");
-            $("[id= state]").click();
+            $("#subjectsInput").setValue("Comp").pressEnter();
+            $("#hobbies-checkbox-1").click();
+            $("#uploadPicture").uploadFromClasspath("image3HW.png");
+            $("#currentAddress").setValue("ул. Рогова, д 1");
+            $("#state").click();
             $("#react-select-3-option-0").click();
-            $("[id= city]").click();
+            $("#city").click();
             $("#react-select-4-option-1").click();
-            $("[id= submit]").click();
+            $("#submit").click();
 
             // Проверки
-            $("[id= lastName]").shouldHave(cssValue("border-color", "rgb(220, 53, 69)"));
+            $("#lastName").shouldHave(cssValue("border-color", "rgb(220, 53, 69)"));
         }
     }

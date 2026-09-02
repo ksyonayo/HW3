@@ -8,8 +8,8 @@ repositories {
 
 dependencies {
     testImplementation (
-            "com.codeborne:selenide:7.14.0",
-            "org.junit.jupiter:junit-jupiter:5.8.2")
+            "com.codeborne:selenide:7.16.1",
+            "org.junit.jupiter:junit-jupiter:5.11.4")
 }
 
 test {
